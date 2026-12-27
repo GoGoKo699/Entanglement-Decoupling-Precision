@@ -1,0 +1,17 @@
+# Entanglement decoupling precision
+
+Alice and Bob share independent locally flagged pure-state mixtures. An inaccessible source may purify the block. Extra Bell pairs are charged on every LOCC branch. Separate full-block marginal accuracy from vanishing joint trace distance to the product with the source.
+
+## Reading routes
+
+- [Overview](README.md) gives the question and the table of necessary and sufficient budgets.
+- [Statements](science/README.md) distinguish equal entropy, unequal variance and distinct spectra.
+- [Model](science/model.md) specifies the reference, transcripts, resource cap and quantifiers.
+- [Example](science/example.md) compares two rank-three spectra and proves the exact zero-budget error under exact preservation.
+- [Construction](science/construction.md) gives the flag redraw, Nielsen conversion and uniform tail comparison including ties.
+- [Converse](science/converse.md) proves conditional power-sum bounds for arbitrary protocols and uses a near-one Rényi order under small marginal error.
+- [Related work](references/RELATED_WORK.md) credits the conversion and decoupling ingredients. [Bibliography](references/sources.bib) lists the sources.
+- [Reproduction](verification/README.md) documents the six checks in [check.py](verification/check.py).
+- [Learning bridge](learning/BRIDGE.md) links the textbook concepts to the [milestones](learning/MILESTONES.md).
+
+Do not transfer the intermediate threshold to equal-variance spectra or unflagged mixtures. The marginal error alone has a specified exponential rate. The joint error may vanish arbitrarily slowly.
